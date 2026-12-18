@@ -1,0 +1,28 @@
+# Environments & local clones
+venv/
+.venv/
+sionna/
+sionna_forge_corpus/
+sionna_forge_corpus.zip
+
+# Secrets & tokens
+.env
+hf_token*
+*.key
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.tmp
+
+# Model weights & checkpoints
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.pth
+
+# OS
+.DS_Store

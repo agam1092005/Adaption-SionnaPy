@@ -1,0 +1,220 @@
+{
+  "baseline": {
+    "total_tasks": 80,
+    "exec_pass_count": 0,
+    "exec_pass_rate": 0.0,
+    "zero_legacy_tf_count": 80,
+    "zero_legacy_tf_rate": 1.0,
+    "valid_numeric_output_count": 0,
+    "valid_numeric_output_rate": 0.0,
+    "passing_task_ids": [],
+    "by_category": {
+      "modulation_awgn": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "ofdm_estimation": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "fec_coding": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "channels_mimo": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "tf_to_pytorch_migration": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      }
+    },
+    "exception_types": {
+      "SyntaxError": 36,
+      "AttributeError": 20,
+      "ModuleNotFoundError": 12,
+      "TypeError": 8,
+      "ImportError": 4
+    },
+    "top_exact_errors": [
+      {
+        "error": "SyntaxError: invalid syntax",
+        "count": 28
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.modulation'",
+        "count": 8
+      },
+      {
+        "error": "SyntaxError: invalid decimal literal",
+        "count": 8
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy' has no attribute 'phy'",
+        "count": 8
+      },
+      {
+        "error": "TypeError: AWGN.call() missing 1 required positional argument: 'no'",
+        "count": 4
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.fec'",
+        "count": 4
+      },
+      {
+        "error": "ImportError: cannot import name 'OFDMChannel' from 'sionna.phy' (/usr/local/lib/python3.13/dist-packages/sionna/phy/__init__.py)",
+        "count": 4
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy.utils' has no attribute 'BinarySource'",
+        "count": 4
+      },
+      {
+        "error": "TypeError: RayleighBlockFading.__init__() missing 4 required positional arguments: 'num_rx', 'num_rx_ant', 'num_tx', and 'num_tx_ant'",
+        "count": 3
+      },
+      {
+        "error": "AttributeError: 'ResourceGridMapper' object has no attribute 'map'",
+        "count": 3
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy.mapping' has no attribute 'ModulationMapper'",
+        "count": 2
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy' has no attribute 'app'",
+        "count": 1
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy.mapping' has no attribute 'QAM'. Did you mean: 'qam'?",
+        "count": 1
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy.ofdm' has no attribute 'OFDMChannel'",
+        "count": 1
+      },
+      {
+        "error": "TypeError: OFDMChannel.__init__() missing 2 required positional arguments: 'channel_model' and 'resource_grid'",
+        "count": 1
+      }
+    ]
+  },
+  "run1": {
+    "total_tasks": 80,
+    "exec_pass_count": 3,
+    "exec_pass_rate": 0.0375,
+    "zero_legacy_tf_count": 80,
+    "zero_legacy_tf_rate": 1.0,
+    "valid_numeric_output_count": 0,
+    "valid_numeric_output_rate": 0.0,
+    "passing_task_ids": [
+      "mod_05",
+      "mod_10",
+      "mod_13"
+    ],
+    "by_category": {
+      "modulation_awgn": {
+        "passed": 3,
+        "total": 16,
+        "pass_rate": 0.1875
+      },
+      "ofdm_estimation": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "fec_coding": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "channels_mimo": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      },
+      "tf_to_pytorch_migration": {
+        "passed": 0,
+        "total": 16,
+        "pass_rate": 0.0
+      }
+    },
+    "exception_types": {
+      "ModuleNotFoundError": 31,
+      "RuntimeError": 14,
+      "AttributeError": 10,
+      "TypeError": 10,
+      "ImportError": 7,
+      "ValueError": 3,
+      "IndexError": 2
+    },
+    "top_exact_errors": [
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.channels'",
+        "count": 8
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.ldpc5g'",
+        "count": 8
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.modulation'",
+        "count": 8
+      },
+      {
+        "error": "RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!",
+        "count": 8
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy.mapping' has no attribute 'QAMMapper'. Did you mean: 'Mapper'?",
+        "count": 5
+      },
+      {
+        "error": "TypeError: OFDMChannel.__init__() missing 1 required positional argument: 'resource_grid'",
+        "count": 5
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.resource_grid'",
+        "count": 5
+      },
+      {
+        "error": "TypeError: AWGN.call() missing 1 required positional argument: 'no'",
+        "count": 4
+      },
+      {
+        "error": "ImportError: cannot import name 'ResourceGrid' from 'sionna.phy' (/usr/local/lib/python3.13/dist-packages/sionna/phy/__init__.py)",
+        "count": 4
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy' has no attribute 'QAMMapper'",
+        "count": 3
+      },
+      {
+        "error": "ValueError: You must provide a valid `constellation`",
+        "count": 3
+      },
+      {
+        "error": "ModuleNotFoundError: No module named 'sionna.phy.channel.estimate'",
+        "count": 2
+      },
+      {
+        "error": "ImportError: cannot import name 'TDL' from 'sionna.phy.channel' (/usr/local/lib/python3.13/dist-packages/sionna/phy/channel/__init__.py)",
+        "count": 2
+      },
+      {
+        "error": "IndexError: tensors used as indices must be long, int, byte or bool tensors",
+        "count": 2
+      },
+      {
+        "error": "AttributeError: module 'sionna.phy' has no attribute 'constellation'",
+        "count": 2
+      }
+    ]
+  }
+}
